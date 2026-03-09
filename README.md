@@ -1,0 +1,1 @@
+Sistema simples de carrinho de compras desenvolvido em Python que permite ao usuário adicionar produtos com seus respectivos valores via terminal, visualizar o carrinho atual durante as compras, conta com validação de entrada para valores numéricos e confirmação (S/N), e ao finalizar exibe todos os itens comprados com seus preços e calcula automaticamente o valor total da compra.
